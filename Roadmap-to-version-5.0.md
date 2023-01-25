@@ -2,7 +2,7 @@
 
 This document states the leadership team's objectives for ASVS 5.0.
 
-Note the [Planned Timescales](https://github.com/OWASP/ASVS/wiki/Roadmap-to-version-5.0#planned-timescales) below.
+Note that the original planned timescales were not possible and we are currently looking at sponsorship options to accelerate progress.
 
 We want to publish this publicly so that our direction is clear. All changes/issues to be handled for 5.0 should be mapped to one of these objectives.
 
@@ -35,12 +35,3 @@ The following sections will highlight our key objectives together with basic act
 * Move explanatory text to the end of the document.
 * Remove or reduce as much explanatory text as possible from around the requirements in the individual chapters as we don’t think anyone is reading it. References we should keep.
 
-## Planned timescales
-
-We are planning to work towards the timescales below and we would appreciate the community's help with this!
-
-* We will review any issues opened before the end of May 2022.
-* June 2022-July 2022 - discussion of open comments.
-* August 2022-October 2022 - writing 5.0 draft 
-* November 2022 - December 2022 - comments and refinement to 5.0 draft (**no major changes**)
-* Release near end of December 2022.
