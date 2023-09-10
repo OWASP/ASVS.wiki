@@ -3,7 +3,9 @@
 ## Install dependencies
 
 ``` bash
+chmod +x ./4.0/*.sh
 chmod +x ./4.0/tools/*.sh
+chmod +x ./5.0/*.sh
 chmod +x ./5.0/tools/*.sh
 ./4.0/tools/install_deps.sh
 ./5.0/tools/install_deps.sh
