@@ -57,3 +57,10 @@ The aim is to move all "[_5.0 - prep](https://github.com/OWASP/ASVS/labels/_5.0%
 As such, the list of issues to focus on is:
 https://github.com/OWASP/ASVS/issues?q=is%3Aopen+is%3Aissue+-label%3A%224b+Major-rework%22+label%3A%22_5.0+-+prep%22
 (Need to continue from #1420)
+
+Breakdown of issues as at 2024-01-25 (not automatically updated):
+- 27 [prep issues to action before 5.0 rework](https://github.com/OWASP/ASVS/issues?q=is%3Aopen+is%3Aissue+-label%3A%224b+Major-rework%22+label%3A%22_5.0+-+prep%22)
+- 70 [prep issues for the 5.0 rework stage](https://github.com/OWASP/ASVS/issues?q=is%3Aopen+is%3Aissue+label%3A%224b+Major-rework%22+label%3A%22_5.0+-+prep%22)
+- 7 [issues for the 5.0 draft stage](https://github.com/OWASP/ASVS/issues?q=is%3Aissue+is%3Aopen+label%3A%22_5.0+-+draft%22+)
+- 15 [issues which are non-blocking for 5.0](https://github.com/OWASP/ASVS/issues?q=is%3Aissue+is%3Aopen+label%3A%22_5.0+-+Not+blocker%22)
+- TOTAL 119 issues
