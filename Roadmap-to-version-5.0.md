@@ -63,4 +63,4 @@ Breakdown of issues as at 2024-01-25 (not automatically updated):
 - 70 [prep issues for the 5.0 rework stage](https://github.com/OWASP/ASVS/issues?q=is%3Aopen+is%3Aissue+label%3A%224b+Major-rework%22+label%3A%22_5.0+-+prep%22)
 - 7 [issues for the 5.0 draft stage](https://github.com/OWASP/ASVS/issues?q=is%3Aissue+is%3Aopen+label%3A%22_5.0+-+draft%22+)
 - 15 [issues which are non-blocking for 5.0](https://github.com/OWASP/ASVS/issues?q=is%3Aissue+is%3Aopen+label%3A%22_5.0+-+Not+blocker%22)
-- TOTAL 119 issues
+- 119 [all open issues](https://github.com/OWASP/ASVS/issues?q=is%3Aopen+is%3Aissue)
