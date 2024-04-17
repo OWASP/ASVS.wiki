@@ -34,6 +34,7 @@ The following sections will highlight our key objectives together with basic act
 ### Streamlined document:
 * Move explanatory text to the end of the document.
 * Remove or reduce as much explanatory text as possible from around the requirements in the individual chapters as we don’t think anyone is reading it. References we should keep.
+* Where requirements are too detailed, we should abstract them and refer to relevant cheat-sheets or other materials in the explanatory text.
 
 
 ## Notes for the road to 5.0
