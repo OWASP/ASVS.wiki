@@ -67,9 +67,6 @@ Breakdown of issues:
 - [![GitHub issue custom search](https://img.shields.io/github/issues-search?query=repo%3Aowasp%2Fasvs%20is%3Aissue%20is%3Aopen%20label%3A%22_5.0%20-%20Not%20blocker%22%20&style=flat&label=Issues%20which%20are%20non-blocking%20for%205.0&color=brightgreen)](https://github.com/OWASP/ASVS/issues?q=is%3Aissue+is%3Aopen+label%3A%22_5.0+-+Not+blocker%22)
 - [![GitHub issue custom search](https://img.shields.io/github/issues-search?query=repo%3Aowasp%2Fasvs%20is%3Aopen%20is%3Aissue&style=flat&label=All%20open%20issues&color=brightgreen)](https://github.com/OWASP/ASVS/issues?q=is%3Aopen+is%3Aissue)
 
-[![GitHub issue custom search](https://img.shields.io/github/issues-search?query=repo%3Aowasp%2Fasvs%20is%3Aopen%20repo%3AOWASP%2FASVS%20is%3Aopen%20is%3Aissue%20label%3A%22_5.0%20-%20prep%22%20label%3AV1&style=flat&label=Open%20V1%20issues&color=brightgreen)](https://github.com/OWASP/ASVS/issues?q=is%3Aopen+label%3AV1+label%3A%22_5.0+-+prep%22)
-
-
 ### Chapter progress
 
 | Chapter | Open Issues | Status | 
