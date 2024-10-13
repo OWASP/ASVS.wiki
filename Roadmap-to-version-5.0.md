@@ -2,11 +2,33 @@
 
 This document states the leadership team's objectives for ASVS 5.0.
 
-Note that the original planned timescales were not possible and we are currently looking at sponsorship options to accelerate progress.
-
 We want to publish this publicly so that our direction is clear. All changes/issues to be handled for 5.0 should be mapped to one of these objectives.
 
 Our driving philosophy for 5.0 is to increase usability and lower the barrier to entry.
+
+## Timescales
+
+We are now in the final countdown to ASVS 5.0. 
+
+We are finishing the rework of existing chapters over the next couple of weeks culminating in an intensive effort to finalize requirement content during the OWASP Project Summit 4-8th November,
+
+We will then work on finishing the other content with a view to releasing by the end of the year.
+
+### What will be finalised during the Project Summit
+
+* Requirement wording
+* Requirement location (chapter and section)
+* Chapter text
+* Level definitions. See the discussions [here](https://github.com/OWASP/ASVS/discussions/1839).
+
+### What will remain afterwards
+
+* Renumbering (including chapter numbering)
+* Setting levels.
+* Changing the [current change tagging](https://github.com/OWASP/ASVS/blob/master/CONTRIBUTING.md#standard-for-changes) into a separate change log.
+* Mapping to OWASP CRE.
+* Introductory text separate to the chapters 
+* The appendix sections.
 
 ## Key Objectives
 
