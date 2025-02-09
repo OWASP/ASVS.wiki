@@ -66,12 +66,13 @@ The following sections will highlight our key objectives together with basic act
 All issues should be marked with one of the following labels:
 
 * [_5.0 - prep](https://github.com/OWASP/ASVS/labels/_5.0%20-%20prep)
+* [_5.0 - rc1](https://github.com/OWASP/ASVS/labels/_5.0%20-%20draft)
 * [_5.0 - draft](https://github.com/OWASP/ASVS/labels/_5.0%20-%20draft)
 * [_5.0 - Not blocker](https://github.com/OWASP/ASVS/labels/_5.0%20-%20Not%20blocker)
 
 The following link should therefore show no issues:
 
-https://github.com/OWASP/ASVS/issues?q=is%3Aopen+is%3Aissue+-label%3A%22_5.0+-+draft%22+-label%3A%22_5.0+-+Not+blocker%22+-label%3A%22_5.0+-+prep%22 
+https://github.com/OWASP/ASVS/issues?q=is%3Aopen%20is%3Aissue%20-label%3A%22_5.0%20-%20draft%22%20-label%3A%22_5.0%20-%20Not%20blocker%22%20-label%3A%22_5.0%20-%20prep%22%20-label%3A%22_5.0%20-%20rc1%22%20
 
 ### Move to rework stage
 
@@ -84,7 +85,7 @@ https://github.com/OWASP/ASVS/issues?q=is%3Aopen+is%3Aissue+-label%3A%224b+Major
 Breakdown of issues:
 
 - [![GitHub issue custom search](https://img.shields.io/github/issues-search?query=repo:owasp/asvs%20is:open%20is:issue%20label:%22_5.0%20-%20prep%22&style=flat&label=Main%20issues%20before%205.0%20RC1&color=brightgreen)](https://github.com/OWASP/ASVS/issues?q=is:open%20is:issue%20label:%22_5.0%20-%20prep%22)
-- [![GitHub issue custom search](https://img.shields.io/github/issues-search?query=repo:owasp/asvs%20is:open%20is:issue%20label:%22_5.0%20-%20RC1%22&style=flat&label=Final%20issues%20before%20RC1&color=brightgreen)](https://github.com/OWASP/ASVS/issues?q=is:open%20is:issue%20label:%22_5.0%20-%20RC1%22)
+- [![GitHub issue custom search](https://img.shields.io/github/issues-search?query=repo:owasp/asvs%20is:open%20is:issue%20label:%22_5.0%20-%20rc1%22&style=flat&label=Final%20issues%20before%20RC1&color=brightgreen)](https://github.com/OWASP/ASVS/issues?q=is:open%20is:issue%20label:%22_5.0%20-%20rc1%22)
 - [![GitHub issue custom search](https://img.shields.io/github/issues-search?query=repo:owasp/asvs%20is:issue%20is:open%20label:%22_5.0%20-%20draft%22%20&style=flat&label=Issues%20for%20the%205.0%20final%20release&color=brightgreen)](https://github.com/OWASP/ASVS/issues?q=is%3Aissue+is%3Aopen+label%3A%22_5.0+-+draft%22+)
 - [![GitHub issue custom search](https://img.shields.io/github/issues-search?query=repo%3Aowasp%2Fasvs%20is%3Aissue%20is%3Aopen%20label%3A%22_5.0%20-%20Not%20blocker%22%20&style=flat&label=Issues%20which%20are%20non-blocking%20for%205.0&color=brightgreen)](https://github.com/OWASP/ASVS/issues?q=is%3Aissue+is%3Aopen+label%3A%22_5.0+-+Not+blocker%22)
 - [![GitHub issue custom search](https://img.shields.io/github/issues-search?query=repo%3Aowasp%2Fasvs%20is%3Aopen%20is%3Aissue&style=flat&label=All%20open%20issues&color=brightgreen)](https://github.com/OWASP/ASVS/issues?q=is%3Aopen+is%3Aissue)
