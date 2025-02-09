@@ -66,7 +66,7 @@ The following sections will highlight our key objectives together with basic act
 All issues should be marked with one of the following labels:
 
 * [_5.0 - prep](https://github.com/OWASP/ASVS/labels/_5.0%20-%20prep)
-* [_5.0 - rc1](https://github.com/OWASP/ASVS/labels/_5.0%20-%20draft)
+* [_5.0 - rc1](https://github.com/OWASP/ASVS/labels/_5.0%20-%20rc1)
 * [_5.0 - draft](https://github.com/OWASP/ASVS/labels/_5.0%20-%20draft)
 * [_5.0 - Not blocker](https://github.com/OWASP/ASVS/labels/_5.0%20-%20Not%20blocker)
 
