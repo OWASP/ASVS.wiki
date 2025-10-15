@@ -1,0 +1,16 @@
+# Process to merge a translation.
+
+1) Bring the markdown translation into a branch within the main ASVS repository and open a pull request.
+2) Make sure that the "Markdown Linter" and "URL Checker" GitHub Actions are passing and that there are no merge conflicts. If there are problems with any of these, this should be rectified now.
+3) Manually run the [Validate Translation](https://github.com/OWASP/ASVS/actions/workflows/validate_translation.yml) GitHub Action with the translation branch specified and the relevant folder specified and make sure any failures are addressed. 
+4) Manually run the [Generate 5.0 Outputs](https://github.com/OWASP/ASVS/actions/workflows/create-5.0-outputs.yml) GitHub Action, with the translation branch specified and the relevant folder specified and review the outputs to ensure they seem to make sense.
+5) Create a docs_xx folder under the 5.0 folder where xx is the translation code
+6) Download the artifacts created by the Generate 5.0 Outputs job and store them in the docs_xx folder with the exception of the PDF output which should go in the folder above.
+7) Update `5.0/languages.txt` with the new language code added.
+8) Update `CONTRIBUTING.md` (under "Translations" section) to move the translation from in progress to complete for the relevant version.
+9) Update `README.md` (under "Translations" section) with the details of the new translation and the associated contributors.
+10) If the spelling GitHub action is failing after this, update the `.github/workflows/config/local-custom.txt` folder with any new spelling failures.
+11) At this point all GitHub Actions should be passing. If that is not the case, this should now be rectified.
+12) If all GitHub Actions pass, the pull request should be squashed and merged.
+13) In a local checkout of the ASVS folder, run: `npx backport -b v5.0.0 --multiple --all` ([Install and configure](https://github.com/sorenlouv/backport?tab=readme-ov-file#quick-start) the `backport` tool if you have not already done so)
+14) Pick the squashed commit to apply back to the 5.0.0 branch.
