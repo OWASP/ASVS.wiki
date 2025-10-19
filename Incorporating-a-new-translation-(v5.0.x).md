@@ -14,3 +14,5 @@
 12) If all GitHub Actions pass, the pull request should be squashed and merged.
 13) In a local checkout of the ASVS folder, run: `npx backport -b v5.0.0 --multiple --all` ([Install and configure](https://github.com/sorenlouv/backport?tab=readme-ov-file#quick-start) the `backport` tool if you have not already done so)
 14) Pick the squashed commit to apply back to the 5.0.0 branch.
+  a) You may need to `git rm` the `languages.txt` and `local-custom.txt` files as they did not exist at the v5.0.0 release.
+15) Add translation details to the public ASVS website [via this page](https://github.com/OWASP/www-project-application-security-verification-standard/blob/master/info.md).
