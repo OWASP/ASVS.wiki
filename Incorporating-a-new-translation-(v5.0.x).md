@@ -29,7 +29,9 @@
 9. In this metadata branch:
 
     a. Update `5.0/languages.txt` with the new language code added.
+
     b. Update `CONTRIBUTING.md` (under "Translations" section) to move the translation from in progress to complete for the relevant version.
+
     c. Update `README.md` (under "Translations" section) with the details of the new translation and the associated contributors.
 
 10. If the spelling GitHub action is failing after this, update the `.github/workflows/config/local-custom.txt` folder with any new spelling failures.
