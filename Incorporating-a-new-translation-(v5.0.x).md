@@ -20,7 +20,7 @@
 
 ## First merge into the translated branch
 
-7. If all GitHub Actions are passing, this translated branch can be squash and merged in to the translated branch.
+7. If all GitHub Actions are passing, this translated branch can be squash and merged in to the _stable_ branch.
 
 ## Prepare changes that will be relevant for both the translated branch and also the main branch
 
